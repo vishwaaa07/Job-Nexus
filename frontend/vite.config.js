@@ -3,5 +3,10 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  server: { host: '127.0.0.1', port: 5173 },
+  server: {
+    host: '127.0.0.1',
+    port: 5173,
+    // Local-only: forward /api to the Flask dev server (python backend/run.py).
+    proxy: { '/api': 'http://127.0.0.1:5000' },
+  },
 })

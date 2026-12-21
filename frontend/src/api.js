@@ -1,4 +1,7 @@
-export const API = import.meta.env.VITE_API_URL || 'http://127.0.0.1:5000/api'
+// Same-origin by default: on Vercel (and `vercel dev`) /api is routed to the Flask service.
+// During plain `npm run dev`, vite.config.js proxies /api to the local Flask server.
+// Set VITE_API_URL only if the API lives on a different origin.
+export const API = import.meta.env.VITE_API_URL || '/api'
 
 export async function api(path, options = {}) {
   const response = await fetch(`${API}${path}`, options)
