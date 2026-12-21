@@ -1,0 +1,26 @@
+DATA ANALYTICS FOUNDATIONS
+Synthetic sample syllabus · 6 modules
+
+COURSE PURPOSE
+Introduce learners to practical data work through guided exercises and a small end-to-end project.
+
+MODULE 1 · SPREADSHEETS
+Organize a table, use formulas, check data quality, and summarize results with pivot tables in Excel.
+
+MODULE 2 · SQL BASICS
+Select and filter records, sort results, and write simple SQL queries against a relational database. Learners see an introduction to joins.
+
+MODULE 3 · PYTHON FOR DATA
+Use introductory Python programming and pandas to read a table, tidy values, and calculate simple summaries.
+
+MODULE 4 · CHARTS AND DASHBOARDS
+Choose a chart, make a basic data visualization, and build a small dashboard. Learners describe the main pattern they notice.
+
+MODULE 5 · COMMUNICATING FINDINGS
+Prepare a short presentation and explain findings to a non-technical audience.
+
+MODULE 6 · MINI PROJECT
+Use a supplied synthetic dataset to answer one question and present a short report.
+
+NOTE
+This is fictional sample course material. It is not an accredited curriculum or a statement about employer demand.

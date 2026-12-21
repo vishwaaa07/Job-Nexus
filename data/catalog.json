@@ -1,0 +1,133 @@
+{
+  "skills": [
+    {"id":"sql","name":"SQL","description":"Querying relational databases, joining tables, filtering, and summarizing data.","aliases":["structured query language","sql queries","database queries","joins"]},
+    {"id":"python","name":"Python","description":"Writing scripts and programs in Python for analysis, automation, or applications.","aliases":["python programming","pandas","python scripts"]},
+    {"id":"excel","name":"Excel","description":"Using spreadsheets, formulas, tables, and analysis features in Microsoft Excel.","aliases":["spreadsheets","spreadsheet formulas","pivot tables","microsoft excel"]},
+    {"id":"data-visualization","name":"Data visualization","description":"Presenting data through charts, dashboards, and clear visual explanations.","aliases":["data visualisation","dashboards","charts","visual reports","data storytelling"]},
+    {"id":"communication","name":"Communication","description":"Explaining work, findings, and decisions clearly to teammates and stakeholders.","aliases":["presentations","stakeholder communication","written communication"]},
+    {"id":"tableau","name":"Tableau","description":"Building and sharing interactive dashboards with Tableau.","aliases":["tableau dashboards","tableau public"]},
+    {"id":"javascript","name":"JavaScript","description":"Programming interactive websites and applications with JavaScript.","aliases":["javascript programming","js"]},
+    {"id":"html-css","name":"HTML and CSS","description":"Structuring web pages with HTML and styling responsive layouts with CSS.","aliases":["html","css","responsive web design","semantic html"]},
+    {"id":"react","name":"React","description":"Building user interfaces with React components and state.","aliases":["react.js","react components","jsx"]},
+    {"id":"git","name":"Git","description":"Tracking code changes and collaborating with version control using Git.","aliases":["version control","github","git workflow"]},
+    {"id":"accessibility","name":"Accessibility","description":"Designing and building inclusive interfaces that work with assistive technology.","aliases":["web accessibility","wcag","accessible interfaces","screen readers"]},
+    {"id":"linux","name":"Linux","description":"Using Linux systems, the shell, files, processes, and permissions.","aliases":["linux command line","bash","shell commands"]},
+    {"id":"networking","name":"Networking","description":"Understanding network protocols, addressing, traffic, and common network services.","aliases":["tcp/ip","network protocols","dns","firewalls"]},
+    {"id":"security-fundamentals","name":"Security fundamentals","description":"Applying basic security practices, threat awareness, and secure configuration.","aliases":["cybersecurity","information security","secure configuration","threat awareness"]},
+    {"id":"incident-response","name":"Incident response","description":"Identifying, documenting, and responding to security incidents.","aliases":["security incident","incident handling","security monitoring"]},
+    {"id":"ux-research","name":"UX research","description":"Understanding user needs through interviews, observation, and usability studies.","aliases":["user research","usability research","user interviews","usability testing"]},
+    {"id":"ui-design","name":"UI design","description":"Designing clear visual interfaces, layouts, and interaction patterns.","aliases":["user interface design","interface design","visual design","wireframes","prototyping"]},
+    {"id":"software-testing","name":"Software testing","description":"Checking software behavior, documenting defects, and validating fixes.","aliases":["quality assurance","qa testing","test cases","automated testing","bug testing"]},
+    {"id":"api-development","name":"API development","description":"Designing and implementing application programming interfaces for software services.","aliases":["rest api","api design","web services","backend api"]},
+    {"id":"cloud-platforms","name":"Cloud platforms","description":"Working with hosted cloud services, deployments, and cloud resource basics.","aliases":["cloud computing","aws","azure","google cloud","cloud services"]},
+    {"id":"troubleshooting","name":"Troubleshooting","description":"Diagnosing technical problems and guiding users through practical fixes.","aliases":["technical support","problem diagnosis","help desk","IT support"]}
+  ],
+  "roles": [
+    {"id":"data-analyst","name":"Data Analyst","description":"Illustrative entry-level analytics role.","requirements":[
+      {"skill_id":"sql","required_level":3,"importance":3,"evidence":"Practice querying and combining data from relational tables.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"python","required_level":2,"importance":2,"evidence":"Use a programming language for basic data cleaning or analysis.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"excel","required_level":3,"importance":2,"evidence":"Work confidently with spreadsheet formulas and summaries.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"data-visualization","required_level":2,"importance":2,"evidence":"Present findings in a chart or dashboard with a clear takeaway.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"communication","required_level":2,"importance":1,"evidence":"Explain analytical work to a non-specialist audience.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"tableau","required_level":2,"importance":1,"evidence":"Build or interpret a basic dashboard in a visualization tool.","source":"Illustrative demo requirement; not externally sourced."}
+    ]},
+    {"id":"frontend-developer","name":"Frontend Developer","description":"Illustrative junior web development role.","requirements":[
+      {"skill_id":"javascript","required_level":3,"importance":3,"evidence":"Build interactive browser experiences with JavaScript.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"html-css","required_level":3,"importance":3,"evidence":"Create semantic, responsive page structures and styles.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"react","required_level":2,"importance":2,"evidence":"Compose reusable interface components and manage UI state.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"git","required_level":2,"importance":1,"evidence":"Use version control to track and share changes.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"accessibility","required_level":2,"importance":2,"evidence":"Build interfaces that support keyboard use and assistive technology.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"communication","required_level":2,"importance":1,"evidence":"Discuss implementation choices and collaborate with a team.","source":"Illustrative demo requirement; not externally sourced."}
+    ]},
+    {"id":"cybersecurity-analyst","name":"Cybersecurity Analyst","description":"Illustrative junior defensive security role.","requirements":[
+      {"skill_id":"linux","required_level":2,"importance":2,"evidence":"Use a Linux environment and basic command-line tools.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"networking","required_level":3,"importance":3,"evidence":"Understand common protocols and network traffic.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"security-fundamentals","required_level":3,"importance":3,"evidence":"Apply security concepts to recognize and reduce common risks.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"incident-response","required_level":2,"importance":2,"evidence":"Follow a documented process to triage and record an incident.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"python","required_level":1,"importance":1,"evidence":"Use basic scripting to inspect or organize information.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"communication","required_level":2,"importance":1,"evidence":"Write clear notes and communicate findings to a team.","source":"Illustrative demo requirement; not externally sourced."}
+    ]},
+    {"id":"backend-developer","name":"Backend Developer","description":"Illustrative junior role building application services and APIs.","requirements":[
+      {"skill_id":"api-development","required_level":3,"importance":3,"evidence":"Build and document an API endpoint for an application.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"python","required_level":3,"importance":3,"evidence":"Write maintainable server-side code and small service features.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"sql","required_level":2,"importance":2,"evidence":"Read and update application data using relational queries.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"git","required_level":2,"importance":2,"evidence":"Track and review code changes with version control.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"security-fundamentals","required_level":2,"importance":1,"evidence":"Apply basic safe handling of application data and credentials.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"communication","required_level":2,"importance":1,"evidence":"Explain implementation choices and coordinate with teammates.","source":"Illustrative demo requirement; not externally sourced."}
+    ]},
+    {"id":"data-engineer","name":"Data Engineer","description":"Illustrative junior role preparing reliable data pipelines.","requirements":[
+      {"skill_id":"sql","required_level":3,"importance":3,"evidence":"Transform and combine data from relational sources.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"python","required_level":3,"importance":3,"evidence":"Write scripts to validate or transform structured data.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"linux","required_level":2,"importance":2,"evidence":"Use command-line tools to inspect files and run jobs.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"git","required_level":2,"importance":2,"evidence":"Track pipeline code and collaborate through version control.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"cloud-platforms","required_level":2,"importance":1,"evidence":"Recognize common cloud data storage and compute services.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"data-visualization","required_level":1,"importance":1,"evidence":"Check and communicate basic data quality patterns.","source":"Illustrative demo requirement; not externally sourced."}
+    ]},
+    {"id":"qa-engineer","name":"QA Engineer","description":"Illustrative junior software quality and testing role.","requirements":[
+      {"skill_id":"software-testing","required_level":3,"importance":3,"evidence":"Write test cases and record defects clearly.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"python","required_level":2,"importance":2,"evidence":"Use a scripting language to support repeatable checks.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"javascript","required_level":2,"importance":2,"evidence":"Inspect interactive browser behavior and test user flows.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"git","required_level":2,"importance":2,"evidence":"Track test changes and collaborate with developers.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"accessibility","required_level":2,"importance":1,"evidence":"Check keyboard access and basic inclusive interaction.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"communication","required_level":2,"importance":2,"evidence":"Share reproducible defect reports with a team.","source":"Illustrative demo requirement; not externally sourced."}
+    ]},
+    {"id":"ux-ui-designer","name":"UX/UI Designer","description":"Illustrative junior role researching and designing usable interfaces.","requirements":[
+      {"skill_id":"ux-research","required_level":3,"importance":3,"evidence":"Gather user feedback and use it to guide design decisions.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"ui-design","required_level":3,"importance":3,"evidence":"Create interface layouts and prototypes for a clear user flow.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"accessibility","required_level":2,"importance":2,"evidence":"Consider inclusive use and accessible interaction patterns.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"html-css","required_level":2,"importance":1,"evidence":"Understand how interface designs translate to responsive pages.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"communication","required_level":2,"importance":2,"evidence":"Present design reasoning and collaborate on feedback.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"data-visualization","required_level":1,"importance":1,"evidence":"Use visual hierarchy to make information easy to scan.","source":"Illustrative demo requirement; not externally sourced."}
+    ]},
+    {"id":"it-support-specialist","name":"IT Support Specialist","description":"Illustrative entry-level user and systems support role.","requirements":[
+      {"skill_id":"troubleshooting","required_level":3,"importance":3,"evidence":"Diagnose common technical problems and guide users through fixes.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"linux","required_level":2,"importance":2,"evidence":"Navigate systems and use basic command-line tools.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"networking","required_level":2,"importance":2,"evidence":"Identify common connectivity and network-service issues.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"security-fundamentals","required_level":2,"importance":2,"evidence":"Follow safe account, device, and data-handling practices.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"incident-response","required_level":1,"importance":1,"evidence":"Record and route incidents using a clear process.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"communication","required_level":3,"importance":3,"evidence":"Explain fixes clearly and respectfully to users.","source":"Illustrative demo requirement; not externally sourced."}
+    ]},
+    {"id":"cloud-support-associate","name":"Cloud Support Associate","description":"Illustrative junior role helping teams use cloud services.","requirements":[
+      {"skill_id":"cloud-platforms","required_level":2,"importance":3,"evidence":"Navigate cloud services and understand basic resource concepts.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"linux","required_level":2,"importance":2,"evidence":"Use shell tools to inspect systems and logs.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"networking","required_level":3,"importance":3,"evidence":"Understand network connectivity and common protocols.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"troubleshooting","required_level":2,"importance":2,"evidence":"Investigate service issues and document next steps.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"security-fundamentals","required_level":2,"importance":2,"evidence":"Follow secure access and configuration practices.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"communication","required_level":2,"importance":1,"evidence":"Share clear updates with users and technical teammates.","source":"Illustrative demo requirement; not externally sourced."}
+    ]},
+    {"id":"business-analyst","name":"Business Analyst","description":"Illustrative junior role translating business questions into evidence.","requirements":[
+      {"skill_id":"communication","required_level":3,"importance":3,"evidence":"Clarify stakeholder needs and summarize findings.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"sql","required_level":2,"importance":2,"evidence":"Answer basic business questions with filtered data queries.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"excel","required_level":3,"importance":3,"evidence":"Organize and summarize information in spreadsheets.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"data-visualization","required_level":2,"importance":2,"evidence":"Present a finding with a suitable chart or dashboard.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"tableau","required_level":1,"importance":1,"evidence":"Interpret a basic dashboard built in a visualization tool.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"python","required_level":1,"importance":1,"evidence":"Recognize opportunities to automate a simple analysis task.","source":"Illustrative demo requirement; not externally sourced."}
+    ]},
+    {"id":"business-intelligence-analyst","name":"Business Intelligence Analyst","description":"Illustrative junior role building repeatable reporting and dashboards.","requirements":[
+      {"skill_id":"sql","required_level":3,"importance":3,"evidence":"Build queries that combine and summarize reporting data.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"tableau","required_level":3,"importance":3,"evidence":"Create and maintain useful business dashboards.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"excel","required_level":2,"importance":2,"evidence":"Validate and share tabular summaries with spreadsheet tools.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"data-visualization","required_level":3,"importance":3,"evidence":"Choose clear visual forms for business measures and trends.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"python","required_level":1,"importance":1,"evidence":"Use basic scripting to support data preparation when useful.","source":"Illustrative demo requirement; not externally sourced."},
+      {"skill_id":"communication","required_level":2,"importance":2,"evidence":"Explain dashboard findings to decision-makers.","source":"Illustrative demo requirement; not externally sourced."}
+    ]}
+  ],
+  "courses": [
+    {"id":"data-analytics-foundations","name":"Data Analytics Foundations","description":"Synthetic syllabus used to demonstrate curriculum review.","coverage":[
+      {"skill_id":"sql","coverage_level":2,"evidence":"Module: filtering and simple SQL queries."},
+      {"skill_id":"python","coverage_level":2,"evidence":"Module: introductory Python and tabular data."},
+      {"skill_id":"excel","coverage_level":3,"evidence":"Module: spreadsheet formulas, pivot tables, and summaries."},
+      {"skill_id":"data-visualization","coverage_level":1,"evidence":"Module: chart types and basic chart construction."}
+    ]},
+    {"id":"web-fundamentals","name":"Web Fundamentals Studio","description":"Synthetic example course for a frontend role.","coverage":[
+      {"skill_id":"html-css","coverage_level":2,"evidence":"Module: semantic page structure and responsive styling."},
+      {"skill_id":"javascript","coverage_level":2,"evidence":"Module: browser events and basic interactive behavior."},
+      {"skill_id":"git","coverage_level":1,"evidence":"Module: save and share code changes."}
+    ]},
+    {"id":"cyber-safety-basics","name":"Cyber Safety Basics","description":"Synthetic example course for a cybersecurity role.","coverage":[
+      {"skill_id":"security-fundamentals","coverage_level":2,"evidence":"Module: security hygiene and threat awareness."},
+      {"skill_id":"networking","coverage_level":1,"evidence":"Module: introduction to internet protocols."},
+      {"skill_id":"linux","coverage_level":1,"evidence":"Lab: basic shell navigation."}
+    ]}
+  ]
+}
