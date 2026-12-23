@@ -1,0 +1,27 @@
+MAYA SHAH
+Data Analyst
+Ahmedabad, Gujarat | +91 98765 43210 | maya.shah@example.com
+
+SUMMARY
+Commerce graduate moving into data analysis, with hands-on experience in reporting, dashboards and data cleaning. Comfortable turning raw records into findings that non-technical teams can act on.
+
+SKILLS
+Excel (pivot tables, lookups), SQL, Python, pandas, Tableau, data visualization, presentation
+
+EXPERIENCE
+Data Analyst Intern | Sahaj Retail Services, Ahmedabad | Jan 2026 - Jun 2026
+- Cleaned and reconciled 1,200 sales records in Excel using formulas and pivot tables.
+- Wrote SQL queries with filters and joins to compare monthly sales across stores.
+- Built a Tableau dashboard that the store team used in weekly reviews.
+- Presented findings to managers and explained the main trends.
+
+PROJECTS
+Library Lending Analysis
+- Used Python and pandas to tidy dates, check missing values and summarize borrowing patterns.
+- Charted month-wise demand to show which categories needed more copies.
+
+EDUCATION
+Bachelor of Commerce, Gujarat University | 2023 - 2026
+
+CERTIFICATIONS
+Introduction to SQL and Data Visualization (online coursework), 2025

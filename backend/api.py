@@ -81,7 +81,7 @@ def compare_inputs():
     if len(role) < 2:
         return jsonify({"error": "Type a target role first."}), 400
     submitted = [
-        {"name": str(item.get("name", "")).strip()[:80], "level": item.get("level")}
+        {"name": str(item.get("name", "")).strip()[:80]}
         for item in (body.get("skills") or [])[:40] if isinstance(item, dict) and str(item.get("name", "")).strip()
     ]
     if not submitted:
@@ -90,12 +90,12 @@ def compare_inputs():
     try:
         info = role_requirements(role)
         matches = match_skills([item["skill_name"] for item in info["requirements"]], [item["name"] for item in submitted])
-        result = compare(info["role"], info["requirements"], submitted, matches, section, course)
+        result = compare(info["role"], info["requirements"], matches, section, course)
     except (LLMUnavailable, ValueError) as error:
         return failure(error)
     result["requirements_source"] = info["source"]
     result["requirements_note"] = (
-        f"Based on {info['sample_size']} job postings, {info['as_of']}" if info["source"] == "live" else "Based on the model's general knowledge, not job postings"
+        f"Based on {info['sample_size']} job postings, {info['as_of']}" if info["source"] == "live" else f"Based on the model's general knowledge, not job postings. Reason: {info.get('note') or 'unknown'}"
     )
     return jsonify(result)
 

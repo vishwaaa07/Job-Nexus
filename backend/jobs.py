@@ -13,7 +13,7 @@ class JobServiceError(Exception):
 def request_json(url, payload=None, headers=None):
     data = json.dumps(payload).encode() if payload is not None else None
     request = Request(url, data, {"Content-Type": "application/json", "Accept": "application/json", "User-Agent": "jobnexus/1.0", **(headers or {})})
-    with urlopen(request, timeout=15) as response:
+    with urlopen(request, timeout=30) as response:
         return json.load(response)
 
 

@@ -30,5 +30,5 @@ LLM_BASE_URL = os.getenv(
 ).rstrip("/")
 LLM_API_KEY = os.getenv("LLM_API_KEY", "")
 LLM_MODEL = os.getenv("LLM_MODEL", "openai/gpt-oss-120b")
-JOOBLE_API_KEY = os.getenv("JOOBLE_API_KEY")
-JSEARCH_API_KEY = os.getenv("JSEARCH_API_KEY")
+JOOBLE_API_KEY = os.getenv("JOOBLE_API_KEY", "").strip()
+JSEARCH_API_KEY = os.getenv("JSEARCH_API_KEY", "").strip().strip('"').strip("'")

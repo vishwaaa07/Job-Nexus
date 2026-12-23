@@ -1,6 +1,6 @@
 # JobNexus
 
-JobNexus compares a candidate's skills or an institute's syllabus with the skills expected for a target role. The AI Skill Extractor can suggest suitable roles and study topics for skill gaps. Syllabus Review identifies uncovered role requirements and suggests syllabus topics that could be added; it does not suggest roles. The app also includes a home page and District Planner.
+JobNexus compares a candidate's skills or an institute's syllabus with the skills expected for a target role. The AI Skill Extractor can suggest suitable roles and study topics for skill gaps. Syllabus Review identifies uncovered role requirements and suggests syllabus topics that could be added and roles the course prepares for. The app also includes a home page and District Planner.
 
 ## Project layout
 
@@ -101,7 +101,6 @@ After adding keys, these commands check the model and job search connections:
 ## Data and service notes
 
 - Without a job search key, role requirements use the model's general knowledge and are labelled that way.
-- Skill levels are entered by the person and are not verified.
 - Job service free tiers have their own usage limits.
 - Job results are cached in `data/demand_cache.json` for seven days.
 - When a hosted model is configured, document text is sent to that provider. Use sample documents for demos.

@@ -45,7 +45,6 @@ export function AnnotatedDocument({ text, items, active, onToggle }) {
 
 const requirements = (result) => [
   ...result.aligned.map((requirement) => ({ ...requirement, state: 'met' })),
-  ...result.unknown.map((requirement) => ({ ...requirement, state: 'unknown' })),
   ...result.gaps.map((requirement) => ({ ...requirement, state: 'gap' })),
 ]
 
@@ -55,7 +54,7 @@ export function RouteMap({ result, start }) {
       <li className="end"><i />{start}</li>
       {requirements(result).map((r) => (
         <li key={r.skill_id} className={r.state}>
-          <i>{r.state === 'met' ? '✓' : r.state === 'unknown' ? '?' : `−${r.gap}`}</i>
+          <i>{r.state === 'met' ? '✓' : '✕'}</i>
           {r.skill_name}
         </li>
       ))}

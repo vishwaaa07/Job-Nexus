@@ -36,7 +36,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 
 .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-.cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.cols { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
 .card { padding: 16px; background: var(--bg); border: 1px solid var(--line); border-left-width: 3px; }
 .card.good { border-left-color: var(--good); }
 .card.warn { border-left-color: var(--warn); }
@@ -78,7 +78,7 @@ input[type="checkbox"] { accent-color: var(--ink); }
 .upload { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 24px; background: var(--bg); border: 1px dashed var(--muted); }
 
 .skills { border-top: 1px solid var(--line); }
-.skill { display: grid; grid-template-columns: minmax(150px, 1fr) minmax(0, 1.6fr) 130px 28px; gap: 12px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.skill { display: grid; grid-template-columns: minmax(150px, 1fr) minmax(0, 1.6fr) 28px; gap: 12px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--line); }
 .skill.off { opacity: 0.5; }
 .check { display: flex; align-items: center; gap: 8px; }
 .evidence { overflow: hidden; color: var(--muted); text-overflow: ellipsis; white-space: nowrap; }
@@ -101,7 +101,7 @@ input[type="checkbox"] { accent-color: var(--ink); }
   .topbar { flex-wrap: wrap; height: auto; gap: 0 16px; padding: 8px 16px; }
   .nav { order: 3; flex-basis: 100%; overflow-x: auto; min-height: 40px; }
   .skill { grid-template-columns: 1fr 28px; }
-  .skill .evidence, .skill select { grid-column: 1 / -1; }
+  .skill .evidence { grid-column: 1 / -1; }
   .skill .remove { grid-column: 2; grid-row: 1; }
   .bar-row { grid-template-columns: 1fr 44px; }
   .bar-row .label { grid-column: 1 / -1; }
@@ -169,7 +169,7 @@ input[type="checkbox"] { accent-color: var(--accent); }
 .with-doc { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: 420px; gap: 16px; }
 .with-doc > * { min-height: 0; overflow: auto; }
 .with-doc .skills { border-bottom: 1px solid var(--line); }
-.with-doc .skill { grid-template-columns: minmax(0, 1fr) 130px 28px; padding-right: 8px; }
+.with-doc .skill { grid-template-columns: minmax(0, 1fr) 28px; padding-right: 8px; }
 .with-doc .evidence { display: none; }
 .doc { position: relative; padding: 16px; background: var(--bg); border: 1px solid var(--line); border-radius: 3px; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 16px; }
 .doc mark { color: inherit; background: color-mix(in srgb, var(--accent) 16%, transparent); border-bottom: 2px solid var(--accent); cursor: pointer; }
@@ -183,7 +183,6 @@ input[type="checkbox"] { accent-color: var(--accent); }
 .route li:last-child::before { right: 50%; }
 .route i { position: relative; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--panel); border: 2px solid var(--warn); font-style: normal; font-weight: 700; }
 .route .met i { background: var(--good); border-color: var(--good); color: var(--bg); }
-.route .unknown i { border: 2px dashed var(--muted); }
 .route .end { font-weight: 700; }
 .route .end i { border-color: var(--accent); background: var(--accent); }
 @media (max-width: 820px) {

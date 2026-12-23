@@ -1,5 +1,5 @@
 DATA ANALYTICS FOUNDATIONS
-Synthetic sample syllabus · 6 modules
+Certificate Course | 6 modules
 
 COURSE PURPOSE
 Introduce learners to practical data work through guided exercises and a small end-to-end project.
@@ -20,7 +20,4 @@ MODULE 5 · COMMUNICATING FINDINGS
 Prepare a short presentation and explain findings to a non-technical audience.
 
 MODULE 6 · MINI PROJECT
-Use a supplied synthetic dataset to answer one question and present a short report.
-
-NOTE
-This is fictional sample course material. It is not an accredited curriculum or a statement about employer demand.
+Use a dataset to answer one question and present a short report.

@@ -81,9 +81,9 @@ def role_requirements(role, where=None):
             }
             write_cache(key, result)
             return result
-    elif found is None:
+    elif found is None and note is None:
         note = "No job-search key is set, so requirements come from the model's general knowledge."
-    else:
+    elif note is None:
         note = f"No postings were found for {role}, so requirements come from the model's general knowledge."
     requirements = from_model(role)
     if not requirements:
